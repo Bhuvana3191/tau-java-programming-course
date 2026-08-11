@@ -1,4 +1,5 @@
 # TAU Java Programming Course
+![Java](https://img.shields.io/badge/Java-21-orange)
 
 Hands-on Java exercises completed as part of **Test Automation University's "Core Java for Beginners"** course, taught by **Angie Jones** (Java Champion, VP Agentic AI Foundation).
 
